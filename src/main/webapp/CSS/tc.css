@@ -1,0 +1,32 @@
+@charset "UTF-8";
+
+
+.menu-loai {
+  border-radius: 10px;
+  box-shadow: 0 0 5px #ddd;
+  background: #fff;
+  padding: 10px;
+}
+
+.item-loai {
+  display: block;
+  padding: 10px;
+  color: #333;
+  text-decoration: none;
+  border-left: 4px solid transparent;
+  transition: 0.2s;
+}
+
+.item-loai:hover {
+  background: #f0f6ff;
+  border-left: 4px solid #007bff;
+  color: #007bff;
+  transform: translateX(3px);
+}
+
+.none {
+  color: #999;
+  text-align: center;
+  margin-top: 10px;
+}
+
